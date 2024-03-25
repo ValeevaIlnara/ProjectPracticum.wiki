@@ -1,3 +1,4 @@
 Проект "Разработка и автоматизация методологии управления рисками и соответствием: формирование типовых сценариев проведения аудитов"
 
-![IMG_9977](https://github.com/ValeevaIlnara/ProjectPracticum/assets/126114860/01d3ace3-0e14-4f9c-ae42-24af19f30cd8)
+![IMG_0077](https://github.com/ValeevaIlnara/ProjectPracticum/assets/126114860/e11376aa-22e1-4702-a457-2307ccf0cfa4)
+
